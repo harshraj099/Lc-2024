@@ -4,17 +4,17 @@ class Solution {
         int mini= (int) 1e9;
         while(l<=h){
             mid=l+(h-l)/2;
-            mini=Math.min(mini,nums[mid]);
+           mini=Math.min(mini,nums[mid]);
             // left half
             if(nums[mid]>nums[h]){
                 l=mid+1;
-                mini=Math.min(mini,nums[l]);
+               
             }
             else{
                 h=mid-1;
-                mini=Math.min(mini,nums[l]);
+                
             }
         }
-        return mini;
+        return Math.min(nums[l],mini);
     }
 }
