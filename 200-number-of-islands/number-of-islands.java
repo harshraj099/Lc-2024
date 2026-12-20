@@ -6,9 +6,9 @@ class Solution {
         Queue<int[]>q=new LinkedList<>();
         q.offer(new int[]{i,j});
         while(!q.isEmpty()){
-            int []arr = q.poll();
-            int r=arr[0];
-            int c=arr[1];
+            int r = q.peek()[0]; // Read front row without removing
+            int c = q.peek()[1]; // Read front col without removing
+            q.remove();     
 
             for(int k=0;k<4;k++){
                 int row=dirc[k][0];
